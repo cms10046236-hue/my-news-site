@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>뉴스 웹사이트 (샘플)</title>
+  <!-- CSS 연결 -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 상단 고정 메뉴바 -->
+  <header class="topbar">
+    <div class="top-left">
+      <div class="logo">
+        <!-- 로고 부분 (네모박스 + 글씨) -->
+        <div class="logo-circle"></div>
+        <span class="logo-text">MyNews</span>
+      </div>
+    </div>
+    <div class="top-right">
+      <button class="login-btn">로그인</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- 좌측 사이드바 -->
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="#">홈</a></li>
+          <li><a href="#">IT</a></li>
+          <li><a href="#">디자인</a></li>
+          <li><a href="#">비즈니스</a></li>
+          <li><a href="#">라이프</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- 가운데 메인 콘텐츠 -->
+    <section class="center-col">
+      <!-- 메인 뉴스 카드 (클릭하면 네이버로 이동) -->
+      <div class="card featured" data-link="https://www.naver.com/">
+        <h2>네이버 뉴스</h2>
+        <p>네이버 메인으로 이동하는 링크</p>
+      </div>
+
+      <!-- 본문 뉴스 -->
+      <div class="card article" data-link="https://www.bbc.com/news">
+        <h3>BBC 국제 뉴스</h3>
+        <p>
+          BBC에서 전하는 최신 세계 뉴스입니다. 클릭 시 BBC 뉴스 사이트로 이동합니다.
+        </p>
+      </div>
+    </section>
+
+    <!-- 오른쪽 사이드 콘텐츠 -->
+    <aside class="right-col">
+      <!-- 카드 클릭 시 각 뉴스 링크로 이동 -->
+      <div class="card small" data-link="https://news.ycombinator.com/">
+        <h4>Hacker News</h4>
+        <p>개발자와 스타트업 소식</p>
+      </div>
+
+      <div class="card small" data-link="https://www.theverge.com/">
+        <h4>The Verge</h4>
+        <p>IT와 디자인 트렌드</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- JS 연결 -->
+  <script src="script.js"></script>
+</body>
+</html>
